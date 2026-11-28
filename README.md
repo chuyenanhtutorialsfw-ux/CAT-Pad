@@ -19,7 +19,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/tai-win.png" alt="TẢI CHO WINDOWS" width="270"></a><br><sub>Không cài được? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.1.2-win-x64.zip">Bản .zip</a></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/tai-win.png" alt="TẢI CHO WINDOWS" width="270"></a><br><sub>Không cài được? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.2.0-win-x64.zip">Bản .zip</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-amd64.deb"><img src="anh/tai-lnx.png" alt="TẢI CHO LINUX" width="270"></a><br><sub>Linux khác: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-x86_64.AppImage">AppImage</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-arm64.zip"><img src="anh/tai-mac.png" alt="TẢI CHO MAC" width="270"></a><br><sub>Mac chip Intel: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-x64.zip">bản Intel</a></sub></td>
   </tr>
@@ -37,6 +37,14 @@
 ---
 
 ## Có gì mới
+
+**Bản 1.2.0** (28/11/2026)
+- **Giấy ô li kiểu vở** (Cài đặt → Loại giấy → **Ô li (kiểu vở)**): 4 hoặc 5 ô li trong một ô lớn, lề đỏ, dòng kẻ tím như vở học sinh. Lưới ô vuông cũ nay tên **Ô vuông**.
+- **Bảng xanh** có dòng kẻ (Cài đặt → Loại giấy → **Bảng xanh**): bút tự đổi sang màu trắng, hình dựng và tên điểm hiện màu sáng.
+- **Đồ thị hàm hai biến z = f(x, y)** (Chèn → Toán): gõ `z = x^2 + y^2`, `z = sin(x)*cos(y)`…, có thể thêm miền `x ∈ [-2; 2], y ∈ [-2; 2]`; bấm **⟳ Xoay 3D** rồi kéo để xoay mặt.
+- **Kéo tên điểm** (A, B, H…) sang chỗ khác bằng công cụ Chọn / Di chuyển điểm / Đặt tên điểm; nhấp đúp vào tên để đổi tên.
+- **Chuột phải trong ô gõ chữ** có Cắt / Chép / Dán / Chọn tất cả — dán được đoạn văn chép từ Word, web vào Văn bản, Đọc mẫu, Bài điền từ.
+- Sửa lỗi: bấm chèn khi ô Văn bản còn trống không có phản hồi; Đọc mẫu không báo gì khi máy chưa có giọng đọc.
 
 **Bản 1.1.2** (21/11/2026)
 - Sửa lỗi **không xoá được sổ**: bấm dấu **⋯** trên thẻ sổ trong **Thư viện sổ** thì menu bị che mất. Giờ **⋯** → **Xoá sổ** dùng được; **Đổi tên**, **Nhân bản** cũng vậy.
@@ -127,7 +135,7 @@ Trên Mac, phím tắt dùng **Cmd** thay cho **Ctrl** (Cmd+Z, Cmd+C, Cmd+V…).
 
 - **Viết tay mượt**: bút bi theo lực nhấn của bút cảm ứng, bút dạ quang, bút laser trình chiếu (chỉnh được độ đậm), tẩy thông minh, giữ yên bút để nắn nét thành đoạn thẳng hoặc hình.
 - **Hình học**: hình vẽ, dựng hình động (kéo điểm, hình tự cập nhật; trung điểm, đường cao, đường vuông góc, giao điểm, tiếp tuyến, đặt tên điểm tuỳ ý…), thước kẻ, compa, tô màu vùng kín.
-- **Toán**: đồ thị hàm số, bảng biến thiên tự động, hệ trục Oxyz, khối 3D xoay nhiều hướng và trải hình, công thức toán, xác suất – thống kê – lượng giác.
+- **Toán**: đồ thị hàm số, đồ thị hàm hai biến z = f(x, y), bảng biến thiên tự động, hệ trục Oxyz, khối 3D xoay nhiều hướng và trải hình, công thức toán, xác suất – thống kê – lượng giác.
 - **Lý – Hoá – Sinh**: bộ công cụ vẽ sẵn theo từng môn (mạch điện, chuyển động, công thức cấu tạo, thí nghiệm, tế bào…), thư viện công thức và hằng số.
 - **Máy tính khoa học tích hợp**: 12 chế độ gồm số phức, hệ cơ số, ma trận, vectơ, thống kê, phân phối, bảng giá trị, giải phương trình và bất phương trình.
 - **Lớp học**: đồng hồ đếm ngược, khung đề bài, bảng, chèn ảnh, nhãn dán; ẩn thanh công cụ để viết toàn màn hình.
@@ -182,7 +190,7 @@ Gửi góp ý, báo lỗi tại mục [**Issues**](https://github.com/chuyenanht
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/dl-win.png" alt="DOWNLOAD FOR WINDOWS" width="270"></a><br><sub>Can't install? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.1.2-win-x64.zip">Portable .zip</a></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/dl-win.png" alt="DOWNLOAD FOR WINDOWS" width="270"></a><br><sub>Can't install? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.2.0-win-x64.zip">Portable .zip</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-amd64.deb"><img src="anh/dl-lnx.png" alt="DOWNLOAD FOR LINUX" width="270"></a><br><sub>Other Linux: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-x86_64.AppImage">AppImage</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-arm64.zip"><img src="anh/dl-mac.png" alt="DOWNLOAD FOR MAC" width="270"></a><br><sub>Intel Mac: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-x64.zip">Intel version</a></sub></td>
   </tr>
@@ -199,6 +207,14 @@ Gửi góp ý, báo lỗi tại mục [**Issues**](https://github.com/chuyenanht
 </p>
 
 ### What's new
+
+**Version 1.2.0** (28 Nov 2026)
+- **School notebook paper (ô li)** (Settings → Paper type → **School notebook (ô li)**): 4 or 5 rows per big square, red margin, purple lines like a Vietnamese pupil's notebook. The old square grid is now called **Square grid**.
+- **Green board** with ruled lines (Settings → Paper type → **Green board**): the pen switches to white, constructions and point names are drawn in light colours.
+- **Function of two variables z = f(x, y)** (Insert → Math): type `z = x^2 + y^2`, `z = sin(x)*cos(y)`…, optionally with a domain `x ∈ [-2; 2], y ∈ [-2; 2]`; click **⟳ Rotate 3D** and drag to turn the surface.
+- **Drag point names** (A, B, H…) to another spot with Select / Move points / Name point; double-click a name to rename it.
+- **Right-click in text boxes** gives Cut / Copy / Paste / Select all — paste text copied from Word or the web into Text, Read aloud or Fill-in-the-blank.
+- Fixed: no feedback when inserting an empty Text box; Read aloud said nothing when the computer has no voices.
 
 **Version 1.1.2** (21 Nov 2026)
 - Fixed: notebooks **could not be deleted** — the **⋯** menu on a notebook card in the **Notebook library** was hidden behind the library. **⋯** → **Delete notebook** works again, and so do **Rename** and **Duplicate**.
@@ -285,7 +301,7 @@ On a Mac, shortcuts use **Cmd** instead of **Ctrl** (Cmd+Z, Cmd+C, Cmd+V…). Th
 
 - **Smooth handwriting**: pressure-sensitive pen, highlighter, presentation laser pointer (adjustable intensity), smart eraser; hold the pen still to straighten a stroke into a line or shape.
 - **Geometry**: shapes, dynamic geometry (drag points and the figure updates; midpoints, altitudes, perpendiculars, intersections, tangents, free point naming…), ruler, compass, fill closed regions.
-- **Maths**: function graphs, automatic variation tables, Oxyz axes, 3D solids you can rotate and unfold, math formulas, probability – statistics – trigonometry.
+- **Maths**: function graphs, surfaces z = f(x, y), automatic variation tables, Oxyz axes, 3D solids you can rotate and unfold, math formulas, probability – statistics – trigonometry.
 - **Physics – Chemistry – Biology**: ready-made drawing tools for each subject (circuits, motion, structural formulas, lab equipment, cells…), formula and constant libraries.
 - **Built-in scientific calculator**: 12 modes including complex numbers, number bases, matrices, vectors, statistics, distributions, tables, equations and inequalities.
 - **Classroom**: countdown timer, question boxes, tables, images, stickers; hide the toolbars to write full screen.

@@ -19,7 +19,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/tai-win.png" alt="TẢI CHO WINDOWS" width="270"></a><br><sub>Không cài được? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.2.0-win-x64.zip">Bản .zip</a></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/tai-win.png" alt="TẢI CHO WINDOWS" width="270"></a><br><sub>Không cài được? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.3.0-win-x64.zip">Bản .zip</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-amd64.deb"><img src="anh/tai-lnx.png" alt="TẢI CHO LINUX" width="270"></a><br><sub>Linux khác: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-x86_64.AppImage">AppImage</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-arm64.zip"><img src="anh/tai-mac.png" alt="TẢI CHO MAC" width="270"></a><br><sub>Mac chip Intel: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-x64.zip">bản Intel</a></sub></td>
   </tr>
@@ -37,6 +37,13 @@
 ---
 
 ## Có gì mới
+
+**Bản 1.3.0** (08/12/2026)
+- **Giấy ô chữ Hán** (Cài đặt → Loại giấy → **Ô chữ Hán**): ô vuông lớn để luyện viết tiếng Trung, mặc định không kẻ bên trong; chọn cỡ ô 1,2 / 1,5 / 2 cm, có thể thêm nét đứt chữ thập **田** hoặc chữ mễ **米**.
+- **Giấy nhạc** (Cài đặt → Loại giấy → **Giấy nhạc**): khuông nhạc 5 dòng kẻ, cỡ khuông nhỏ / vừa / lớn, giữa các khuông có chỗ ghi lời.
+- **Chọn vùng** và **Kéo trang** nay nằm ngay cạnh bút và tẩy trên thanh công cụ — đổi qua lại giữa viết, xoá, chọn, kéo nhanh hơn.
+- **Cắt xén ảnh:** dán (Ctrl+V) hoặc chèn ảnh → bấm **⛶ Cắt xén** trên thanh xanh → kéo các nút tròn để bỏ phần thừa. Ảnh gốc vẫn được giữ: mở lại để nới khung hoặc **Lấy lại ảnh gốc**.
+- **Máy tính khoa học:** bấm `2`, phím phân số, rồi `3` giờ ra **2/3** như máy Casio (trước đây thành số 2 đứng trước một phân số).
 
 **Bản 1.2.0** (28/11/2026)
 - **Giấy ô li kiểu vở** (Cài đặt → Loại giấy → **Ô li (kiểu vở)**): 4 hoặc 5 ô li trong một ô lớn, lề đỏ, dòng kẻ tím như vở học sinh. Lưới ô vuông cũ nay tên **Ô vuông**.
@@ -190,7 +197,7 @@ Gửi góp ý, báo lỗi tại mục [**Issues**](https://github.com/chuyenanht
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/dl-win.png" alt="DOWNLOAD FOR WINDOWS" width="270"></a><br><sub>Can't install? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.2.0-win-x64.zip">Portable .zip</a></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/dl-win.png" alt="DOWNLOAD FOR WINDOWS" width="270"></a><br><sub>Can't install? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.3.0-win-x64.zip">Portable .zip</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-amd64.deb"><img src="anh/dl-lnx.png" alt="DOWNLOAD FOR LINUX" width="270"></a><br><sub>Other Linux: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-x86_64.AppImage">AppImage</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-arm64.zip"><img src="anh/dl-mac.png" alt="DOWNLOAD FOR MAC" width="270"></a><br><sub>Intel Mac: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-x64.zip">Intel version</a></sub></td>
   </tr>
@@ -207,6 +214,13 @@ Gửi góp ý, báo lỗi tại mục [**Issues**](https://github.com/chuyenanht
 </p>
 
 ### What's new
+
+**Version 1.3.0** (8 Dec 2026)
+- **Chinese grid paper** (Settings → Paper type → **Chinese grid**): large squares for practising Chinese characters, with no inner lines by default; cell size 1.2 / 1.5 / 2 cm, optional dashed **田** cross or **米** cross-and-diagonals guides.
+- **Music staff paper** (Settings → Paper type → **Music staff**): five-line staves in small / medium / large size, with room for lyrics between staves.
+- **Select** and **Pan** now sit right next to the pen and eraser on the toolbar, so switching between writing, erasing, selecting and moving is quicker.
+- **Crop pictures:** paste (Ctrl+V) or insert a picture → click **⛶ Crop** on the blue bar → drag the round handles to trim it. The original is kept: open it again to widen the frame or **Restore original**.
+- **Scientific calculator:** pressing `2`, the fraction key, then `3` now gives **2/3** like a Casio (it used to put the 2 in front of an empty fraction).
 
 **Version 1.2.0** (28 Nov 2026)
 - **School notebook paper (ô li)** (Settings → Paper type → **School notebook (ô li)**): 4 or 5 rows per big square, red margin, purple lines like a Vietnamese pupil's notebook. The old square grid is now called **Square grid**.

@@ -19,7 +19,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/tai-win.png" alt="TẢI CHO WINDOWS" width="270"></a><br><sub>Không cài được? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.3.0-win-x64.zip">Bản .zip</a></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/tai-win.png" alt="TẢI CHO WINDOWS" width="270"></a><br><sub>Không cài được? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.3.2-win-x64.zip">Bản .zip</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-amd64.deb"><img src="anh/tai-lnx.png" alt="TẢI CHO LINUX" width="270"></a><br><sub>Linux khác: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-x86_64.AppImage">AppImage</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-arm64.zip"><img src="anh/tai-mac.png" alt="TẢI CHO MAC" width="270"></a><br><sub>Mac chip Intel: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-x64.zip">bản Intel</a></sub></td>
   </tr>
@@ -37,6 +37,11 @@
 ---
 
 ## Có gì mới
+
+**Bản 1.3.2** (25/12/2026)
+- **Khuôn parabol** (nút Thước → **Khuôn parabol**): khuôn nhựa trong có mép cong, khe cong và lỗ tròn như ngoài đời; đặt bút sát mép, trong khe hoặc sát lỗ tròn là nét bám theo, kéo để dời, kéo nút tròn để xoay.
+- Sửa lỗi **ảnh xuất ra bị cắt:** Xuất PNG (trang này, cả sheet, theo khoảng trang) giờ luôn đủ cả trang trên mọi cỡ màn hình.
+- Sửa lỗi **giao điểm đứng im khi kéo đường:** trong Dựng hình động, bấm công cụ **Điểm** đúng chỗ hai đường cắt nhau giờ được giao điểm thật — kéo đường nào thì điểm cũng chạy theo (đường thẳng, đoạn thẳng, đường tròn, cạnh tam giác…).
 
 **Bản 1.3.0** (08/12/2026)
 - **Giấy ô chữ Hán** (Cài đặt → Loại giấy → **Ô chữ Hán**): ô vuông lớn để luyện viết tiếng Trung, mặc định không kẻ bên trong; chọn cỡ ô 1,2 / 1,5 / 2 cm, có thể thêm nét đứt chữ thập **田** hoặc chữ mễ **米**.
@@ -197,7 +202,7 @@ Gửi góp ý, báo lỗi tại mục [**Issues**](https://github.com/chuyenanht
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/dl-win.png" alt="DOWNLOAD FOR WINDOWS" width="270"></a><br><sub>Can't install? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.3.0-win-x64.zip">Portable .zip</a></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-Setup.exe"><img src="anh/dl-win.png" alt="DOWNLOAD FOR WINDOWS" width="270"></a><br><sub>Can't install? <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-1.3.2-win-x64.zip">Portable .zip</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-amd64.deb"><img src="anh/dl-lnx.png" alt="DOWNLOAD FOR LINUX" width="270"></a><br><sub>Other Linux: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-linux-x86_64.AppImage">AppImage</a></sub></td>
     <td align="center" width="33%"><a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-arm64.zip"><img src="anh/dl-mac.png" alt="DOWNLOAD FOR MAC" width="270"></a><br><sub>Intel Mac: <a href="https://github.com/chuyenanhtutorialsfw-ux/CAT-Pad/releases/latest/download/CAT-Pad-mac-x64.zip">Intel version</a></sub></td>
   </tr>
@@ -214,6 +219,11 @@ Gửi góp ý, báo lỗi tại mục [**Issues**](https://github.com/chuyenanht
 </p>
 
 ### What's new
+
+**Version 1.3.2** (25 Dec 2026)
+- **Parabola template** (Rulers → **Parabola template**): a clear template with curved ends, a curved slot and a round hole, like the real one; start the pen near an edge, inside the slot or near the hole and the stroke follows it; drag to move, drag the round knob to rotate.
+- Fixed **exported images being cut off:** PNG export (this page, whole sheet, page range) now always contains the full page on any screen size.
+- Fixed **intersection points staying put when a line moves:** in Dynamic geometry, clicking with the **Point** tool exactly where two lines cross now creates a real intersection point that follows whichever line you move (lines, segments, circles, triangle sides…).
 
 **Version 1.3.0** (8 Dec 2026)
 - **Chinese grid paper** (Settings → Paper type → **Chinese grid**): large squares for practising Chinese characters, with no inner lines by default; cell size 1.2 / 1.5 / 2 cm, optional dashed **田** cross or **米** cross-and-diagonals guides.
